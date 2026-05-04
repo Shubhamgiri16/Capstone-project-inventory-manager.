@@ -1,0 +1,1 @@
+# Capstone-project-inventory-manager.
